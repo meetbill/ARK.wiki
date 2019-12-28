@@ -20,3 +20,15 @@ loader(pmode)，其中 pmode 为
 zookeeper
 local（python $ARK_DEV_PATH/ark/are/loader.py main.py -p local -c ../conf/ark.conf）
 ```
+
+loader.py 主要是为了进行启动配置的  guardian_main,guardian_main 为自定义内容
+```
+def guardian_main(mode):
+    """
+
+    :return:
+    """
+    guardian = LocalPullKeyMappingGuardian(
+        "../event", {"hello": "say_hello"}, "strategy", DemoExecFuncSet())
+    return guardian
+```
