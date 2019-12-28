@@ -13,7 +13,7 @@
 ```
 > 启动日志
 ```
-# 
+# are/ha.py:        self._pd.add_listener(self.state_listener) # 配置高可用，初始化时会 HAMaster.init_environment() 会用到
 INFO.ARK 2019-12-28 21:41:45,776 MainProcess.MainThread@11111 persistence.py:665/add_listener# nothing to do in FilePersistence.add_listener()
 DEBUG.ARK 2019-12-28 21:41:45,780 MainProcess.MainThread@11111 persistence.py:644/create_node# create node success, path:/tmp/pertst/11111/alive_clients/22222#, value:, ephemeral:True, sequence:True, makepath:True
 INFO.ARK 2019-12-28 21:41:45,783 MainProcess.MainThread@11111 context.py:56/load_context# load context success
