@@ -32,3 +32,8 @@ def guardian_main(mode):
         "../event", {"hello": "say_hello"}, "strategy", DemoExecFuncSet())
     return guardian
 ```
+
+这里就需要看下  LocalPullKeyMappingGuardian 的实现
+```
+from ark.assemble.localpull_keymapping import LocalPullKeyMappingGuardian
+```
