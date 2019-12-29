@@ -24,6 +24,13 @@ INFO.ARK 2019-12-28 21:41:45,787 MainProcess.MainThread@11111 context.py:139/upd
 INFO.ARK 2019-12-28 21:41:45,798 MainProcess.MainThread@11111 ha.py:92/choose_master# I am new master, scheduler
 INFO.ARK 2019-12-28 21:41:45,799 MainProcess.MainThread@11111 ha.py:105/choose_master# choose master finishe
 ```
+> 启动的进程
+```
+809987243  5218 77548   0  2:40PM ttys005    0:03.13 /usr/local/Cellar/python@2/2.7.14_3/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python /Users/wangbin34/test/ARK/ark/are/loader.py main.py -p local -c ../conf/ark.conf
+809987243  5219  5218   0  2:40PM ttys005    0:00.02 /usr/local/Cellar/python@2/2.7.14_3/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python /Users/wangbin34/test/ARK/ark/are/loader.py main.py -p local -c ../conf/ark.conf
+809987243  5220  5218   0  2:40PM ttys005    0:00.19 /usr/local/Cellar/python@2/2.7.14_3/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python /Users/wangbin34/test/ARK/ark/are/loader.py main.py -p local -c ../conf/ark.conf
+809987243  5221  5218   0  2:40PM ttys005    0:00.05 /usr/local/Cellar/python@2/2.7.14_3/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python /Users/wangbin34/test/ARK/ark/are/loader.py main.py -p local -c ../conf/ark.conf
+```
 > echo '{"strategy": "hello"}' > event
 ```
 INFO.ARK 2019-12-29 14:46:59,065 MainProcess.Thread-2@11111 sensor.py:153/event_dealer# get a new event from external system
