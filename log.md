@@ -26,32 +26,42 @@ INFO.ARK 2019-12-28 21:41:45,799 MainProcess.MainThread@11111 ha.py:105/choose_m
 ```
 > echo '{"strategy": "hello"}' > event
 ```
-INFO.ARK 2019-12-28 22:44:18,309 MainProcess.Thread-2@11111 sensor.py:153/event_dealer# get a new event from external system
-INFO.ARK 2019-12-28 22:44:18,310 MainProcess.MainThread@11111 sensor.py:50/on_sensor_message# get new event:{u'strategy': u'hello'}
-INFO.ARK 2019-12-28 22:44:18,311 MainProcess.MainThread@11111 sensor.py:90/get_operation_id# event operation_id:86d8768a-2980-11ea-a0eb-8c8590a6b8cd
-DEBUG.ARK 2019-12-28 22:44:18,312 MainProcess.MainThread@11111 persistence.py:644/create_node# create node success, path:/tmp/pertst/11111/operations/86d8768a-2980-11ea-a0eb-8c8590a6b8cd, value:, ephemeral:False, sequence:False, makepath:False
-DEBUG.ARK 2019-12-28 22:44:18,314 MainProcess.MainThread@11111 persistence.py:510/save_data# save data success, path:/tmp/pertst/11111/operations/86d8768a-2980-11ea-a0eb-8c8590a6b8cd
-INFO.ARK 2019-12-28 22:44:18,315 MainProcess.MainThread@11111 context.py:108/save_operation# save operation_id:86d8768a-2980-11ea-a0eb-8c8590a6b8cd success
-INFO.ARK 2019-12-28 22:44:18,316 MainProcess.MainThread@11111 context.py:153/create_operation# create new operation success, operation_id:86d8768a-2980-11ea-a0eb-8c8590a6b8cd
-DEBUG.ARK 2019-12-28 22:44:18,317 MainProcess.MainThread@11111 framework.py:219/send# send message to message pump success, message:SENSED_MESSAGE
-INFO.ARK 2019-12-28 22:44:18,318 MainProcess.MainThread@11111.86d8768a-2980-11ea-a0eb-8c8590a6b8cd decision.py:38/on_decision_message# on decision message:SENSED_MESSAGE
-INFO.ARK 2019-12-28 22:44:18,319 MainProcess.MainThread@11111.86d8768a-2980-11ea-a0eb-8c8590a6b8cd decision.py:99/decision_logic# begin decision logic, message:SENSED_MESSAGE
-DEBUG.ARK 2019-12-28 22:44:18,320 MainProcess.MainThread@11111.86d8768a-2980-11ea-a0eb-8c8590a6b8cd framework.py:219/send# send message to message pump success, message:DECIDED_MESSAGE
-DEBUG.ARK 2019-12-28 22:44:18,321 MainProcess.MainThread@11111 persistence.py:510/save_data# save data success, path:/tmp/pertst/11111/context
-INFO.ARK 2019-12-28 22:44:18,322 MainProcess.MainThread@11111 context.py:128/save_context# save context success
-INFO.ARK 2019-12-28 22:44:18,323 MainProcess.MainThread@11111 framework.py:442/on_persistence# context persistent success
-DEBUG.ARK 2019-12-28 22:44:18,325 MainProcess.MainThread@11111 persistence.py:510/save_data# save data success, path:/tmp/pertst/11111/context
-INFO.ARK 2019-12-28 22:44:18,326 MainProcess.MainThread@11111 context.py:128/save_context# save context success
-INFO.ARK 2019-12-28 22:44:18,326 PoolWorker-3.MainThread@11111.86d8768a-2980-11ea-a0eb-8c8590a6b8cd executor.py:170/message_handler# process new message
-INFO.ARK 2019-12-28 22:44:18,327 MainProcess.MainThread@11111 framework.py:442/on_persistence# context persistent success
-DEBUG.ARK 2019-12-28 22:44:18,329 PoolWorker-3.MainThread@11111.86d8768a-2980-11ea-a0eb-8c8590a6b8cd executor.py:171/message_handler# process new message,param:{'.inner_executor_key': 'say_hello', u'strategy': u'hello'}
-INFO.GUARDIAN 2019-12-28 22:44:18,332 PoolWorker-3.MainThread@11111.86d8768a-2980-11ea-a0eb-8c8590a6b8cd main.py:25/say_hello# hello, event params:{'.inner_executor_key': 'say_hello', u'strategy': u'hello'}
-INFO.ARK 2019-12-28 22:44:18,334 MainProcess.MainThread@11111 framework.py:522/on_message# execute message return:<ark.are.framework.OperationMessage object at 0x10443b4d0>
-DEBUG.ARK 2019-12-28 22:44:18,335 MainProcess.MainThread@11111 framework.py:219/send# send message to message pump success, message:COMPLETE_MESSAGE
-DEBUG.ARK 2019-12-28 22:44:18,337 MainProcess.MainThread@11111.86d8768a-2980-11ea-a0eb-8c8590a6b8cd persistence.py:521/delete_node# delete node success, path:/tmp/pertst/11111/operations/86d8768a-2980-11ea-a0eb-8c8590a6b8cd
-INFO.ARK 2019-12-28 22:44:18,337 MainProcess.MainThread@11111.86d8768a-2980-11ea-a0eb-8c8590a6b8cd context.py:168/delete_operation# delete operation from context success, operation_id:86d8768a-2980-11ea-a0eb-8c8590a6b8cd
-INFO.ARK 2019-12-28 22:44:18,339 MainProcess.MainThread@11111.86d8768a-2980-11ea-a0eb-8c8590a6b8cd decision.py:38/on_decision_message# on decision message:COMPLETE_MESSAGE
-DEBUG.ARK 2019-12-28 22:44:18,340 MainProcess.MainThread@11111 persistence.py:510/save_data# save data success, path:/tmp/pertst/11111/context
-INFO.ARK 2019-12-28 22:44:18,341 MainProcess.MainThread@11111 context.py:128/save_context# save context success
-INFO.ARK 2019-12-28 22:44:18,341 MainProcess.MainThread@11111 framework.py:442/on_persistence# context persistent success
+INFO.ARK 2019-12-29 14:46:59,065 MainProcess.Thread-2@11111 sensor.py:153/event_dealer# get a new event from external system
+>-----------------------------------------------sleep 20
+
+INFO.ARK 2019-12-29 14:47:14,900 MainProcess.MainThread@11111 sensor.py:50/on_sensor_message# get new event:{u'strategy': u'hello'}
+INFO.ARK 2019-12-29 14:47:14,902 MainProcess.MainThread@11111 sensor.py:90/get_operation_id# event operation_id:0c6079a3-2a07-11ea-9d49-8c8590a6b8cd
+DEBUG.ARK 2019-12-29 14:47:14,904 MainProcess.MainThread@11111 persistence.py:644/create_node# create node success, path:/tmp/pertst/11111/operations/0c6079a3-2a07-11ea-9d49-8c8590a6b8cd, value:, ephemeral:False, sequence:False, makepath:False
+DEBUG.ARK 2019-12-29 14:47:14,905 MainProcess.MainThread@11111 persistence.py:510/save_data# save data success, path:/tmp/pertst/11111/operations/0c6079a3-2a07-11ea-9d49-8c8590a6b8cd
+INFO.ARK 2019-12-29 14:47:14,906 MainProcess.MainThread@11111 context.py:108/save_operation# save operation_id:0c6079a3-2a07-11ea-9d49-8c8590a6b8cd success
+INFO.ARK 2019-12-29 14:47:14,907 MainProcess.MainThread@11111 context.py:153/create_operation# create new operation success, operation_id:0c6079a3-2a07-11ea-9d49-8c8590a6b8cd
+DEBUG.ARK 2019-12-29 14:47:14,908 MainProcess.MainThread@11111 framework.py:219/send# send message to message pump success, message:SENSED_MESSAGE
+>-----------------------------------------------sleep 20
+
+INFO.ARK 2019-12-29 14:47:34,914 MainProcess.MainThread@11111.0c6079a3-2a07-11ea-9d49-8c8590a6b8cd decision.py:38/on_decision_message# on decision message:SENSED_MESSAGE
+INFO.ARK 2019-12-29 14:47:34,916 MainProcess.MainThread@11111.0c6079a3-2a07-11ea-9d49-8c8590a6b8cd decision.py:99/decision_logic# begin decision logic, message:SENSED_MESSAGE
+DEBUG.ARK 2019-12-29 14:47:34,918 MainProcess.MainThread@11111.0c6079a3-2a07-11ea-9d49-8c8590a6b8cd framework.py:219/send# send message to message pump success, message:DECIDED_MESSAGE
+DEBUG.ARK 2019-12-29 14:47:34,919 MainProcess.MainThread@11111 persistence.py:510/save_data# save data success, path:/tmp/pertst/11111/context
+INFO.ARK 2019-12-29 14:47:34,920 MainProcess.MainThread@11111 context.py:128/save_context# save context success
+INFO.ARK 2019-12-29 14:47:34,921 MainProcess.MainThread@11111 framework.py:443/on_persistence# context persistent success
+>-----------------------------------------------sleep 20
+
+DEBUG.ARK 2019-12-29 14:47:54,925 MainProcess.MainThread@11111 persistence.py:510/save_data# save data success, path:/tmp/pertst/11111/context
+INFO.ARK 2019-12-29 14:47:54,926 PoolWorker-3.MainThread@11111.0c6079a3-2a07-11ea-9d49-8c8590a6b8cd executor.py:170/message_handler# process new message
+INFO.ARK 2019-12-29 14:47:54,931 MainProcess.MainThread@11111 context.py:128/save_context# save context success
+DEBUG.ARK 2019-12-29 14:47:54,931 PoolWorker-3.MainThread@11111.0c6079a3-2a07-11ea-9d49-8c8590a6b8cd executor.py:171/message_handler# process new message,param:{'.inner_executor_key': 'say_hello', u'strategy': u'hello'}
+INFO.ARK 2019-12-29 14:47:54,932 MainProcess.MainThread@11111 framework.py:443/on_persistence# context persistent success
+INFO.GUARDIAN 2019-12-29 14:47:54,933 PoolWorker-3.MainThread@11111.0c6079a3-2a07-11ea-9d49-8c8590a6b8cd main.py:25/say_hello# hello, event params:{'.inner_executor_key': 'say_hello', u'strategy': u'hello'}
+>-----------------------------------------------sleep 20
+
+INFO.ARK 2019-12-29 14:48:14,938 MainProcess.MainThread@11111 framework.py:523/on_message# execute message return:<ark.are.framework.OperationMessage object at 0x106362890>
+DEBUG.ARK 2019-12-29 14:48:14,940 MainProcess.MainThread@11111 framework.py:219/send# send message to message pump success, message:COMPLETE_MESSAGE
+>-----------------------------------------------sleep 20
+
+DEBUG.ARK 2019-12-29 14:48:34,945 MainProcess.MainThread@11111.0c6079a3-2a07-11ea-9d49-8c8590a6b8cd persistence.py:521/delete_node# delete node success, path:/tmp/pertst/11111/operations/0c6079a3-2a07-11ea-9d49-8c8590a6b8cd
+INFO.ARK 2019-12-29 14:48:34,946 MainProcess.MainThread@11111.0c6079a3-2a07-11ea-9d49-8c8590a6b8cd context.py:168/delete_operation# delete operation from context success, operation_id:0c6079a3-2a07-11ea-9d49-8c8590a6b8cd
+INFO.ARK 2019-12-29 14:48:34,947 MainProcess.MainThread@11111.0c6079a3-2a07-11ea-9d49-8c8590a6b8cd decision.py:38/on_decision_message# on decision message:COMPLETE_MESSAGE
+DEBUG.ARK 2019-12-29 14:48:34,948 MainProcess.MainThread@11111 persistence.py:510/save_data# save data success, path:/tmp/pertst/11111/context
+INFO.ARK 2019-12-29 14:48:34,949 MainProcess.MainThread@11111 context.py:128/save_context# save context success
+INFO.ARK 2019-12-29 14:48:34,950 MainProcess.MainThread@11111 framework.py:443/on_persistence# context persistent success
 ```
