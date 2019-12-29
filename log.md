@@ -15,7 +15,10 @@
 ```
 # are/ha.py:        self._pd.add_listener(self.state_listener) # 配置高可用，初始化时会 HAMaster.init_environment() 会用到
 INFO.ARK 2019-12-28 21:41:45,776 MainProcess.MainThread@11111 persistence.py:665/add_listener# nothing to do in FilePersistence.add_listener()
+# leader_election.create_instance()
 DEBUG.ARK 2019-12-28 21:41:45,780 MainProcess.MainThread@11111 persistence.py:644/create_node# create node success, path:/tmp/pertst/11111/alive_clients/22222#, value:, ephemeral:True, sequence:True, makepath:True
+# leader_election.choose_master()
+# 成为主时会执行回调函数 self._start_scheduler_func = start_scheduler_func
 INFO.ARK 2019-12-28 21:41:45,783 MainProcess.MainThread@11111 context.py:56/load_context# load context success
 INFO.ARK 2019-12-28 21:41:45,787 MainProcess.MainThread@11111 context.py:139/update_lock# update context lock, True
 INFO.ARK 2019-12-28 21:41:45,798 MainProcess.MainThread@11111 ha.py:92/choose_master# I am new master, scheduler
