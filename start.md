@@ -63,8 +63,11 @@ class LocalPullKeyMappingGuardian(framework.GuardianFramework):
         :param int process_count: 进程数
         :param int query_interval: 查询事件的时间间隔
         """
+        # 感知
         sen = LocalCallbackSensor(event_file, query_interval)
+        # 决策
         dec = decision.KeyMappingDecisionMaker(mapping, from_key)
+        # 执行
         exe = executor.CallbackExecutor(func_set, process_count)
         listener_list = [sen, dec, exe]
         for listener in listener_list:
