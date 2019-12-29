@@ -1,4 +1,21 @@
 ## 相关日志
+## 日志文件命名规范
+> 完整日志
+```
+guardian-all.log
+```
+> 用户日志
+```
+guardian.log
+guardian.debug.log
+```
+> 框架日志
+```
+framework.debug.log
+framework.info.log
+```
+
+## demo 日志
 
 > 配置
 ```
