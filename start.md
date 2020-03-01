@@ -232,10 +232,12 @@ class GuardianFramework(MessagePump):
             persistence.PersistenceDriver = persistence.FilePersistence
         config.GuardianConfig.load_config()
         ArkServer().start()
+        #------------------------------------ha choose_master
         HAMaster.init_environment()
-        leader_election = HAMaster(self.obtain_leader, self.release_leader)
+        leader_election = HAMaster(self.obtain_leader, self.release_leader) # self.obtain_leader 和 self.release_leader 是两个回调函数
         leader_election.create_instance()
         leader_election.choose_master()
+        #------------------------------------ha choose_master  end
         while self._run_tag:
             if self._is_leader:
                 self.run_loop()
