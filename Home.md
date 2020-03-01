@@ -1,4 +1,4 @@
-Welcome to the ARK wiki!
+自愈机器人框架（Application Remediation & Keeping，以下简称 ARK）
 
 > 调研
 ```
