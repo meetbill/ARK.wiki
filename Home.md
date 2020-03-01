@@ -18,5 +18,9 @@ Netflix Winston 服务自愈框架
 ```
 ARK 主要的角色是高可用的决策功能
 
+## 使用
+> * [start](https://github.com/meetbill/ARK/wiki/start)
+> * [日志](https://github.com/meetbill/ARK/wiki/log)
+
 ## 传送门
 [智能体（Intelligent Agent）](https://en.wikipedia.org/wiki/Intelligent_agent)
