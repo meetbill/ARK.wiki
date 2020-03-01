@@ -16,3 +16,7 @@ Netflix Winston 服务自愈框架
  +-----------+----->     +-----------+
                 操作接口
 ```
+ARK 主要的角色是高可用的决策功能
+
+## 传送门
+[智能体（Intelligent Agent）](https://en.wikipedia.org/wiki/Intelligent_agent)
