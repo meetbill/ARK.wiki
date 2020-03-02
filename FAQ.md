@@ -39,9 +39,9 @@ File "/home/work/meetbill/ARK/ark/are/executor.py", line 107, in active
 ```
 > 问题解决
 ```
-解决方法（1~3需要root权限）:
+解决方法（1~3需要 root 权限）:
 1、修改/etc/fstab 增加：tmpfs /dev/shm tmpfs defaults 0 0
 2、mount /dev/shm
 3、chmod 777 /dev/shm
-4、直接使用jumbo强制重装Python（不影响已安装的python库）。运行 jumbo install -f python。
+4、直接使用jumbo强制重装Python（不影响已安装的 python库）。运行 jumbo install -f python。
 ```
