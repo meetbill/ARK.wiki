@@ -1,5 +1,8 @@
 自愈机器人框架（Application Remediation & Keeping，以下简称 ARK）
 
+* [百度智能运维工程架构](https://blog.csdn.net/g2V13ah/article/details/80288286)
+* [百度智能运维框架ARK系统设计理解](http://www.sreguide.com/%e7%b3%bb%e7%bb%9f%e8%ae%be%e8%ae%a1/%e7%99%be%e5%ba%a6%e6%99%ba%e8%83%bd%e8%bf%90%e7%bb%b4%e6%a1%86%e6%9e%b6ark%e7%b3%bb%e7%bb%9f%e8%ae%be%e8%ae%a1%e7%90%86%e8%a7%a3.html)
+
 > 调研
 ```
 Google Auxon 容量规划框架
