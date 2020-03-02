@@ -1,3 +1,11 @@
+# 本地测试
+```
+cd ARK
+ARK_DEV_PATH=$(pwd)
+export PYTHONPATH=$ARK_DEV_PATH:$PYTHONPATH
+cd $ARK_DEV_PATH/demo/local_guardian/bin
+python $ARK_DEV_PATH/ark/are/loader.py main.py -p local -c ../conf/ark.conf
+```
 # 启动
 > $ARK_DEV_PATH/ark/are/loader.py
 ```
