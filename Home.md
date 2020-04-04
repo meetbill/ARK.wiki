@@ -25,6 +25,11 @@ ARK 主要的角色是高可用的决策功能
 > * [start](https://github.com/meetbill/ARK/wiki/start)
 > * [日志](https://github.com/meetbill/ARK/wiki/log)
 > * [常见问题及处理](https://github.com/meetbill/ARK/wiki/FAQ)
+### 启动分析
+> 启动后有四个进程(一个父进程，3个子进程)
+```
+其中一个子进程是 Simpleserver 的 web 进程
+```
 ## 源码分析
 > * [are](https://github.com/meetbill/ARK/wiki/are) (ARK Runtime Environment，ARK 运行时环境)
 > * [component](https://github.com/meetbill/ARK/wiki/component)
