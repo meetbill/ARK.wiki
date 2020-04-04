@@ -25,6 +25,10 @@ ARK 主要的角色是高可用的决策功能
 > * [start](https://github.com/meetbill/ARK/wiki/start)
 > * [日志](https://github.com/meetbill/ARK/wiki/log)
 > * [常见问题及处理](https://github.com/meetbill/ARK/wiki/FAQ)
+## 源码分析
+> * [are](https://github.com/meetbill/ARK/wiki/are)
+> * [component](https://github.com/meetbill/ARK/wiki/component)
+> * [opal](https://github.com/meetbill/ARK/wiki/opal)
 
 ## 传送门
 [智能体（Intelligent Agent）](https://en.wikipedia.org/wiki/Intelligent_agent)
