@@ -92,6 +92,8 @@ Traceback (most recent call last):
     raise exception.EPNoNodeError()
 EPNoNodeError
 
+# 初始化 ha 实例 leader_election = HAMaster(self.obtain_leader, self.release_leader) 
+## self._pd.add_listener(self.state_listener)
 INFO.ARK 2020-04-05 07:56:44,657 MainProcess.MainThread@migrate persistence.py:665/add_listener# nothing to do in FilePersistence.add_listener()
 
 # 创建临时有序节点
