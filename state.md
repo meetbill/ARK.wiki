@@ -76,6 +76,12 @@ framework.py:234 add_listener
 2 启动 Guardian，framework.py:364 start (GuardianFramework)
 >>> 加载配置: config.GuardianConfig.load_config()
 >>> 启动 report web 服务: ArkServer().start()【读取的 ES 中数据，需要改造】
+>>> 初始化 Guardian 运行环境: HAMaster.init_environment()
+>>>>>>创建 Guardian 在持久化文件，上下文路径(context),(alive_clients),(operations)
+>>> 选主
+>>>>>> leader_election = HAMaster(self.obtain_leader, self.release_leader)
+>>>>>> leader_election.create_instance()
+>>>>>> leader_election.choose_master() 选主成功后会回调 self.obtain_leader
 ```
 > 启动 log
 ```
