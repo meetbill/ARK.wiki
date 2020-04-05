@@ -59,6 +59,12 @@ def guardian_main(mode):
     ls = LocalPullStateMachineGuardian('../event', nodes)
     return ls
 ```
+> 启动顺序
+```
+framework.py:364 start (GuardianFramework)
+>>> 加载配置: config.GuardianConfig.load_config()
+>>> 启动 report web 服务: ArkServer().start()【读取的 ES 中数据，需要改造】
+```
 > 启动 log
 ```
 # framework.py:377 config.GuardianConfig.load_config() ==> config.py:86 cls.load_remote_env()
