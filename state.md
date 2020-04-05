@@ -84,7 +84,7 @@ framework.py:234 add_listener
 >>>>>> leader_election.choose_master() 选主成功后会回调 self.obtain_leader
 
 3 进入循环: run_loop
->>> 当消息泵中无消息时,添加空闲消息
+>>> 当消息泵中无消息时,添加空闲消息到 self._message_queue(_message_queue 是个列表)
 >>> 读取消息：message = self._message_queue[0]
 >>> 循环 self._listener_list，并执行 listener.on_message(message)
 -----------------------------------
