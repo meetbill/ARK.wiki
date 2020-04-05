@@ -62,6 +62,7 @@ def guardian_main(mode):
 > 启动顺序
 ```
 1 初始化 Guardian
+用户 Guardian
 -----------------------------
 sen = LocalCallbackSensor(event_file, query_interval)
 dec = decision.StateMachineDecisionMaker()
@@ -70,6 +71,7 @@ listener_list = [sen, dec, exe]
 for listener in listener_list:
     self.add_listener(listener)
 -----------------------------
+framework.py:234 add_listener
 
 2 启动 Guardian，framework.py:364 start (GuardianFramework)
 >>> 加载配置: config.GuardianConfig.load_config()
