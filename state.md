@@ -238,3 +238,16 @@ for listener in self._listener_list:
 <ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
 ----------- IDLE_MESSAGE
 ```
+### 各 listener 关注的消息类型
+> sensor 感知
+```
+ ['IDLE_MESSAGE']
+```
+> decision 决策
+```
+['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+```
+> executor 执行
+```
+['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+```
