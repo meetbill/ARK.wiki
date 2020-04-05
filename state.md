@@ -136,6 +136,25 @@ INFO.ARK 2020-04-05 07:56:44,712 MainProcess.MainThread@migrate ha.py:92/choose_
 INFO.ARK 2020-04-05 07:56:44,720 MainProcess.MainThread@migrate ha.py:105/choose_master# choose master finished
 ```
 ## Listener 关注的消息
+> 代码
+```
+if not self._message_queue:
+    self._message_queue.append(IDLEMessage())
+message = self._message_queue[0]
+# 输出 message name
+print "==========================>", message.name
+for listener in self._listener_list:
+    # 输出 listener 及其关注的消息类型列表
+    print listener, self.list_listener_concern(listener)
+    if message.name not in self.list_listener_concern(listener):
+        continue
+    else:
+        pass
+    # 输出 message name
+    print "-----------", message.name
+...
+```
+> 输出
 ```
 ==========================> IDLE_MESSAGE
 <ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
