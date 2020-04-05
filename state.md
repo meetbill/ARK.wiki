@@ -101,6 +101,7 @@ INFO.ARK 2020-04-05 07:56:44,657 MainProcess.MainThread@migrate persistence.py:6
 DEBUG.ARK 2020-04-05 07:56:44,670 MainProcess.MainThread@migrate persistence.py:644/create_node# create node success, path:/home/users/meetbill/test/ARK/demo/local_guardian_state/pertst/migrate/alive_clients/1001#, value:, ephemeral:True, sequence:True, makepath:True
 
 # 选主
+## 选主后进行回调 self.obtain_leader
 INFO.ARK 2020-04-05 07:56:44,680 MainProcess.MainThread@migrate context.py:56/load_context# load context success
 INFO.ARK 2020-04-05 07:56:44,694 MainProcess.MainThread@migrate context.py:139/update_lock# update context lock, True
 INFO.ARK 2020-04-05 07:56:44,712 MainProcess.MainThread@migrate ha.py:92/choose_master# I am new master, scheduler
