@@ -92,6 +92,7 @@ if not self._message_queue:
     self._message_queue.append(IDLEMessage())
 message = self._message_queue[0]
 for listener in self._listener_list:
+    # self.list_listener_concern(listener) 用于获取消息处理器关注的消息类型列表
     if message.name not in self.list_listener_concern(listener):
         continue
     else:
