@@ -82,6 +82,33 @@ framework.py:234 add_listener
 >>>>>> leader_election = HAMaster(self.obtain_leader, self.release_leader)
 >>>>>> leader_election.create_instance() 创建临时有序节点
 >>>>>> leader_election.choose_master() 选主成功后会回调 self.obtain_leader
+
+3 进入循环: run_loop
+>>> 当消息泵中无消息时,添加空闲消息
+>>> 读取消息：message = self._message_queue[0]
+>>> 循环 self._listener_list，并执行 listener.on_message(message)
+-----------------------------------
+if not self._message_queue:
+    self._message_queue.append(IDLEMessage())
+message = self._message_queue[0]
+for listener in self._listener_list:
+    if message.name not in self.list_listener_concern(listener):
+        continue
+    else:
+        pass
+    try:
+        if isinstance(message, OperationMessage):
+            log.Logger.setoid(message.operation_id)
+        listener.on_message(message)
+    except:
+        log.f("error occurred on listener:{}".format(listener.__class__))
+    finally:
+        log.Logger.clearoid()
+
+self._message_queue.remove(message)
+if not isinstance(message, IDLEMessage):
+    self.on_persistence()
+-----------------------------------
 ```
 > 启动 log
 ```
