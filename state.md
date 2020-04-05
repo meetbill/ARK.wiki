@@ -1,5 +1,65 @@
 # 状态机使用
+> guardian
+```
+#!/usr/bin/python
+# coding=utf8
 
+import os
+import sys
+sys.path.append(os.path.abspath(os.path.dirname(__file__) + '/' + '../lib/'))
+from ark.assemble.localpull_statemachine import LocalPullStateMachineGuardian
+from ark.are.executor import BaseExecFuncSet
+from ark.are import log
+from ark.are import graph
+import time
+
+
+class State1(graph.State):
+    """
+	状态机的第一个阶段，该阶段执行完成之后，接着返回的下一待执行阶段，本例中返回"state2"
+    """
+    def process(self, session, current_node, nodes_process):
+        """
+
+        :param session:
+        :param current_node:
+        :param nodes_process:
+        :return:
+        """
+        log.info("state1 process---------------")
+        time.sleep(2)
+        #print "state1 process---------------"
+        return "state2"
+
+
+class State2(graph.State):
+    """
+	状态机的第二个阶段，该阶段执行完之后，返回"ARK_NODE_END"，表示执行完成
+    """
+    def process(self, session, current_node, nodes_process):
+        """
+
+        :param session:
+        :param current_node:
+        :param nodes_process:
+        :return:
+        """
+        log.info("state2 process-----------")
+        time.sleep(2)
+        #print "state2 process---------------"
+        return "ARK_NODE_END"
+
+
+def guardian_main(mode):
+    """
+
+    :return:
+    """
+    nodes = [State1("state1"), State2("state2")]
+    ls = LocalPullStateMachineGuardian('../event', nodes)
+    return ls
+```
+> 启动 log
 ```
 CRITICAL.ARK 2020-04-05 07:56:44,642 MainProcess.MainThread@migrate persistence.py:460/_run_catch# Node not exist:/home/users/meetbill/test/ARK/demo/local_guardian_state/pertst/migrate/config
 Traceback (most recent call last):
