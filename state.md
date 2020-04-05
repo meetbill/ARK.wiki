@@ -135,3 +135,87 @@ INFO.ARK 2020-04-05 07:56:44,694 MainProcess.MainThread@migrate context.py:139/u
 INFO.ARK 2020-04-05 07:56:44,712 MainProcess.MainThread@migrate ha.py:92/choose_master# I am new master, scheduler
 INFO.ARK 2020-04-05 07:56:44,720 MainProcess.MainThread@migrate ha.py:105/choose_master# choose master finished
 ```
+## Listener 关注的消息
+```
+==========================> IDLE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+----------- IDLE_MESSAGE
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+----------- IDLE_MESSAGE
+==========================> IDLE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+----------- IDLE_MESSAGE
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+----------- IDLE_MESSAGE
+==========================> IDLE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+----------- IDLE_MESSAGE
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+----------- IDLE_MESSAGE
+==========================> IDLE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+----------- IDLE_MESSAGE
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+----------- IDLE_MESSAGE
+==========================> SENSED_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+----------- SENSED_MESSAGE
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+==========================> DECIDED_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+----------- DECIDED_MESSAGE
+==========================> IDLE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+----------- IDLE_MESSAGE
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+----------- IDLE_MESSAGE
+==========================> STATE_COMPLETE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+==========================> IDLE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+----------- IDLE_MESSAGE
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+----------- IDLE_MESSAGE
+==========================> STATE_COMPLETE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+==========================> IDLE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+----------- IDLE_MESSAGE
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+----------- IDLE_MESSAGE
+==========================> STATE_COMPLETE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+==========================> IDLE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+----------- IDLE_MESSAGE
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+----------- IDLE_MESSAGE
+==========================> COMPLETE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+----------- COMPLETE_MESSAGE
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+==========================> IDLE_MESSAGE
+<ark.component.local_sensor.LocalCallbackSensor object at 0x7f235e6eef90> ['IDLE_MESSAGE']
+----------- IDLE_MESSAGE
+<ark.are.decision.StateMachineDecisionMaker object at 0x7f235e6f3090> ['SENSED_MESSAGE', 'COMPLETE_MESSAGE']
+<ark.are.executor.StateMachineExecutor object at 0x7f235e6f3150> ['IDLE_MESSAGE', 'DECIDED_MESSAGE', 'CONTROL_MESSAGE']
+----------- IDLE_MESSAGE
+```
