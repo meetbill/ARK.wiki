@@ -23,6 +23,7 @@ ARK 主要的角色是高可用的决策功能
 
 ## 使用
 > * [start](https://github.com/meetbill/ARK/wiki/start)
+>   * [状态机例子](https://github.com/meetbill/ARK/wiki/state)
 > * [日志](https://github.com/meetbill/ARK/wiki/log)
 > * [常见问题及处理](https://github.com/meetbill/ARK/wiki/FAQ)
 ### 启动分析
