@@ -61,11 +61,13 @@ def guardian_main(mode):
 ```
 > 启动 log
 ```
+# framework.py:377 config.GuardianConfig.load_config() ==> config.py:86 cls.load_remote_env()
 CRITICAL.ARK 2020-04-05 07:56:44,642 MainProcess.MainThread@migrate persistence.py:460/_run_catch# Node not exist:/home/users/meetbill/test/ARK/demo/local_guardian_state/pertst/migrate/config
 Traceback (most recent call last):
   File "/home/users/meetbill/test/ARK/ark/are/persistence.py", line 457, in _run_catch
     raise exception.EPNoNodeError()
 EPNoNodeError
+
 INFO.ARK 2020-04-05 07:56:44,657 MainProcess.MainThread@migrate persistence.py:665/add_listener# nothing to do in FilePersistence.add_listener()
 DEBUG.ARK 2020-04-05 07:56:44,670 MainProcess.MainThread@migrate persistence.py:644/create_node# create node success, path:/home/users/meetbill/test/ARK/demo/local_guardian_state/pertst/migrate/alive_clients/1001#, value:, ephemeral:True, sequence:True, makepath:True
 INFO.ARK 2020-04-05 07:56:44,680 MainProcess.MainThread@migrate context.py:56/load_context# load context success
