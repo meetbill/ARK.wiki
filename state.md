@@ -61,7 +61,17 @@ def guardian_main(mode):
 ```
 > 启动顺序
 ```
-framework.py:364 start (GuardianFramework)
+1 初始化 Guardian
+-----------------------------
+sen = LocalCallbackSensor(event_file, query_interval)
+dec = decision.StateMachineDecisionMaker()
+exe = executor.StateMachineExecutor(nodes, process_count)
+listener_list = [sen, dec, exe]
+for listener in listener_list:
+    self.add_listener(listener)
+-----------------------------
+
+2 启动 Guardian，framework.py:364 start (GuardianFramework)
 >>> 加载配置: config.GuardianConfig.load_config()
 >>> 启动 report web 服务: ArkServer().start()【读取的 ES 中数据，需要改造】
 ```
