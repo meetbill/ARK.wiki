@@ -12,3 +12,4 @@ ARE（ARK Runtime Environment，ARK运行时环境），提供支持 User code �
 消息处理器基类，包含对消息的注册、处理等功能
 是 "GuardianFramework" 消息驱动模型中消息处理的主体部分。感知器、决策器、执行器都是该类的子类。
 ```
+[实例属性和类属性](https://www.liaoxuefeng.com/wiki/1016959663602400/1017594591051072)
