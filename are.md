@@ -13,3 +13,8 @@ ARE（ARK Runtime Environment，ARK运行时环境），提供支持 User code �
 是 "GuardianFramework" 消息驱动模型中消息处理的主体部分。感知器、决策器、执行器都是该类的子类。
 ```
 [实例属性和类属性](https://www.liaoxuefeng.com/wiki/1016959663602400/1017594591051072)
+> _concerned_message_list
+```
+_concerned_message_list 在基类中是类属性，在子类中初始化为实例属性
+_concerned_message_list 是个 list ，记录着该 Listener 关注的消息类型列表
+```
