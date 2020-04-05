@@ -80,7 +80,7 @@ framework.py:234 add_listener
 >>>>>>创建 Guardian 在持久化文件，上下文路径(context),(alive_clients),(operations)
 >>> 选主
 >>>>>> leader_election = HAMaster(self.obtain_leader, self.release_leader)
->>>>>> leader_election.create_instance()
+>>>>>> leader_election.create_instance() 创建临时有序节点
 >>>>>> leader_election.choose_master() 选主成功后会回调 self.obtain_leader
 ```
 > 启动 log
@@ -93,9 +93,13 @@ Traceback (most recent call last):
 EPNoNodeError
 
 INFO.ARK 2020-04-05 07:56:44,657 MainProcess.MainThread@migrate persistence.py:665/add_listener# nothing to do in FilePersistence.add_listener()
+
+# 创建临时有序节点
 DEBUG.ARK 2020-04-05 07:56:44,670 MainProcess.MainThread@migrate persistence.py:644/create_node# create node success, path:/home/users/meetbill/test/ARK/demo/local_guardian_state/pertst/migrate/alive_clients/1001#, value:, ephemeral:True, sequence:True, makepath:True
 INFO.ARK 2020-04-05 07:56:44,680 MainProcess.MainThread@migrate context.py:56/load_context# load context success
 INFO.ARK 2020-04-05 07:56:44,694 MainProcess.MainThread@migrate context.py:139/update_lock# update context lock, True
+
+# 选主
 INFO.ARK 2020-04-05 07:56:44,712 MainProcess.MainThread@migrate ha.py:92/choose_master# I am new master, scheduler
 INFO.ARK 2020-04-05 07:56:44,720 MainProcess.MainThread@migrate ha.py:105/choose_master# choose master finished
 ```
