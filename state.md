@@ -97,6 +97,7 @@ EPNoNodeError
 INFO.ARK 2020-04-05 07:56:44,657 MainProcess.MainThread@migrate persistence.py:665/add_listener# nothing to do in FilePersistence.add_listener()
 
 # 创建临时有序节点
+## leader_election.create_instance()
 DEBUG.ARK 2020-04-05 07:56:44,670 MainProcess.MainThread@migrate persistence.py:644/create_node# create node success, path:/home/users/meetbill/test/ARK/demo/local_guardian_state/pertst/migrate/alive_clients/1001#, value:, ephemeral:True, sequence:True, makepath:True
 
 # 选主
